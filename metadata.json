@@ -1,0 +1,7 @@
+{
+  "uuid": "cpu-ram-indicator@v0ff4k.github.io",
+  "name": "CPU RAM Indicator",
+  "description": "Shows CPU load and RAM usage in the top bar. CPU load is colored from green to red, and both values have a fixed dark-gray background that stays readable with any theme.\n\nReads /proc/stat and /proc/meminfo, no dependencies.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": "https://github.com/v0ff4k/cpu-ram-indicator"
+}
