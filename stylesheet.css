@@ -1,0 +1,18 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+
+.usage-label {
+    padding: 2px 6px;
+    margin: 0 2px;
+    border-radius: 4px;
+    /* Fixed dark-gray background instead of pure black, so it works on any theme. */
+    background-color: #333333;
+}
+
+.ram-usage-label {
+    color: #f0f0f0;
+}
+
+.cpu-usage-label {
+    /* Base color; the extension overrides it with a green -> red value. */
+    color: #f0f0f0;
+}
